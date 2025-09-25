@@ -11,7 +11,12 @@
       <div class="w-full flex justify-end">
         <a class="px-3 py-2 rounded-md bg-red-500 inline-block text-md mb-3" href="/logout">Logout</a>
       </div>
-    <h2 class="text-3xl mb-3"><span class="font-light">Hello </span><%= user.name %></h2>
+    <div class="flex items-start gap-3">
+      <div class="h-10 w-10 rounded-md overflow-hidden">
+        <img class="h-full w-full object-cover" src="/images/uploads/<%= user.profilepic %>">
+      </div>
+      <h2 class="text-3xl mb-3"><span class="font-light">Hello </span><%= user.name %></h2>
+    </div>
     <h5 class="mb-5">You can Create a new Post</h5>
 
     <form action="/post" method="post">
